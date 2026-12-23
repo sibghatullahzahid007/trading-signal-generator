@@ -3,3 +3,5 @@ base = "light"
 primaryColor = "#257de0"
 [browser]
 gatherUsageStats = false
+[server]
+showEmailPrompt = false
