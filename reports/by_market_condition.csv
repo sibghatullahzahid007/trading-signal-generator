@@ -1,0 +1,17 @@
+symbol,settings,condition,count,mean
+BTCUSDT,baseline,Falling,17,-0.408
+BTCUSDT,baseline,Rising,16,-0.591
+BTCUSDT,baseline,Sideways,37,-0.506
+BTCUSDT,baseline,Unknown,1,-1.113
+BTCUSDT,grid0,Falling,13,-0.446
+BTCUSDT,grid0,Rising,15,-0.582
+BTCUSDT,grid0,Sideways,31,-0.393
+BTCUSDT,grid0,Unknown,1,-1.113
+ETHUSDT,baseline,Falling,19,-0.155
+ETHUSDT,baseline,Rising,17,0.474
+ETHUSDT,baseline,Sideways,21,0.11
+ETHUSDT,baseline,Unknown,1,-1.071
+ETHUSDT,grid0,Falling,15,-0.082
+ETHUSDT,grid0,Rising,11,0.533
+ETHUSDT,grid0,Sideways,17,0.243
+ETHUSDT,grid0,Unknown,2,-1.067

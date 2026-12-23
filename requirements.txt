@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+plotly>=5.20
+yfinance>=0.2.50
+curl_cffi
+certifi
+streamlit>=1.35
+pytest>=8
